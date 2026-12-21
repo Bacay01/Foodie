@@ -415,8 +415,6 @@ export default function Home() {
           <p className="mt-8 text-center text-[9.5px] text-[#b3b6aa]">
             Food photos from{" "}
             <a href="https://www.pexels.com" target="_blank" rel="noreferrer" className="underline underline-offset-2">Pexels</a>
-            {" "}and{" "}
-            <a href="https://unsplash.com" target="_blank" rel="noreferrer" className="underline underline-offset-2">Unsplash</a>
           </p>
         </div>
       </div>
